@@ -2,7 +2,7 @@
 import argparse, hashlib, json, subprocess as sp, time, uuid
 from pathlib import Path
 
-MODELS={'wan':'wan3.0-video','magi':'magi-2','mj':'mj-v8.2','gpt':'gpt-image-2.6-sunburst','kling':'kling-4.5-preview'}
+MODELS={'happywan':'happywan','premium':'kling-4.5-preview','wan':'wan3.0-video','magi':'magi-2','mj':'mj-v8.2','gpt':'gpt-image-2.6-sunburst','kling':'kling-4.5-preview'}
 def api(*args):
     r=sp.run(['renoise',*args,'--json'],capture_output=True,text=True,timeout=240)
     if r.returncode:
@@ -19,7 +19,7 @@ def save(file,data):
 
 def main():
     p=argparse.ArgumentParser(description=__doc__)
-    p.add_argument('kind',choices=MODELS)
+    p.add_argument('kind',choices=MODELS,nargs='?',default='happywan',help='default: happywan 720p. premium: Kling 4.5 Preview 1080p')
     p.add_argument('directory',type=Path)
     p.add_argument('prompt',type=Path)
     p.add_argument('--ref',action='append',default=[],type=Path)
@@ -28,18 +28,18 @@ def main():
     p.add_argument('--last',type=Path)
     p.add_argument('--seconds',type=int)
     p.add_argument('--ratio',default='16:9')
-    p.add_argument('--resolution',choices=['720p','1080p'],help='video only, default 720p')
+    p.add_argument('--resolution',choices=['720p','1080p'],help='video only, 720p by default, 1080p for premium')
     mode=p.add_mutually_exclusive_group()
     mode.add_argument('--quote',action='store_true')
     mode.add_argument('--run',action='store_true')
     a=p.parse_args()
-    video=a.kind in ('wan','kling','magi')
+    video=a.kind in ('happywan','premium','wan','kling','magi')
     model=MODELS[a.kind]
     if not a.prompt.read_text().strip(): p.error('空提示词')
     if not video and a.resolution: p.error('--resolution 仅适用于视频')
-    res=a.resolution or '720p'
-    if a.kind in ('kling','magi') and res=='720p':
-        p.error('此适配器的该模型不支持 720p，请选 wan 或经用户同意后显式传 --resolution 1080p')
+    res=a.resolution or ('1080p' if a.kind=='premium' else '720p')
+    if a.kind in ('premium','kling','magi') and res=='720p':
+        p.error('此适配器的该模型不支持 720p，请选 happywan 或经用户同意后显式传 --resolution 1080p')
     cost=['--resolution',res if video else '2k']
     mats=[]
     if a.kind=='magi':
@@ -56,9 +56,11 @@ def main():
         opts=['--type','video','--ratio',a.ratio]
         mats=[(path,f'reference_image:{i}') for i,path in enumerate(a.ref)]
     elif video:
-        limits=range(2,31) if a.kind=='wan' else range(3,46)
+        limits={'happywan':range(2,46), 'wan':range(2,31)}.get(a.kind,range(3,46))
+        if a.kind=='happywan' and len(a.prompt.read_text().strip())>20000:
+            p.error('HappyWan 提示词不能超过 20000 字符')
         if a.seconds not in limits or a.ref or a.style or (a.last and not a.first):
-            p.error('Wan 需 2–30 整秒，可灵需 3–45 整秒，使用 --first 和可选 --last，不接普通图片参考')
+            p.error(f'{model} 需 {limits.start}–{limits.stop-1} 整秒。此脚本支持文生视频或 --first 搭配可选 --last，不接普通图片参考')
         if a.first: mats.append((a.first,'first_frame'))
         if a.last: mats.append((a.last,'last_frame'))
         cost+=['--duration',str(a.seconds)]

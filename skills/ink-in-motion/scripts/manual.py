@@ -17,7 +17,6 @@ def text(value):
 def build(plan):
     title = text(plan['title'])
     ratio = text(plan.get('ratio', '16:9'))
-    resolution = text(plan.get('resolution', '720p'))
     frames = plan.get('frames', [])
     shots = plan.get('shots', [])
     if not isinstance(frames, list) or not isinstance(shots, list) or not (frames or shots):
@@ -27,7 +26,22 @@ def build(plan):
     if frames:
         readme += ['', ' · '.join(f'[K{i}](k{i}.txt)' for i in range(len(frames)))]
     if shots:
-        readme += ['', f'视频选 {resolution}，逐段复制 V 文件内容，按表配图。平台只支持首帧时可用上一段末帧续拍。选用文生视频时直接使用镜头描述。', '',
+        tier = plan.get('tier', 'standard')
+        if tier not in ('standard', 'premium'):
+            raise ValueError('tier 请选择 standard 或 premium')
+        model = text(plan.get('model', 'kling-4.5-preview' if tier == 'premium' else 'happywan'))
+        if model.lower() in ('kling-4.5-preview', 'kling 4.5 preview', 'kling 4.5', '可灵 4.5', 'kling', 'premium'):
+            model = 'kling-4.5-preview'
+        elif model.lower() == 'happywan':
+            model = 'happywan'
+        if tier == 'premium' and model != 'kling-4.5-preview':
+            raise ValueError('精品版与指定模型冲突，请明确保留哪一项')
+        resolution = text(plan.get('resolution', '1080p' if model=='kling-4.5-preview' else '720p')).lower()
+        if model=='kling-4.5-preview' and resolution=='720p':
+            raise ValueError('可灵 4.5 Preview 不支持 720p，请先确认模型和分辨率')
+        plan = dict(plan, model=model, resolution=resolution)
+        display = {'happywan':'HappyWan', 'kling-4.5-preview':'可灵 4.5 Preview'}.get(model,model)
+        readme += ['', f'视频选 {display} {resolution}，逐段复制 V 文件内容，按表配图。平台只支持首帧时可用上一段末帧续拍。选用文生视频时直接使用镜头描述。', '',
                    '| 秒 | 视频提示词 | 首帧 | 尾帧 |', '|---|---|---|---|']
         start = 0
         for i, shot in enumerate(shots):

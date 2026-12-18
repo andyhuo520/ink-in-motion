@@ -4,10 +4,19 @@
 
 1. 确认确需生成。用户只要故事或改现有字幕时，直接完成本地工作。明确要求手动时直接给手动包。其他生成请求先检查当前客户端里已连接、有权限的 Renoise MCP，确认有模型、报价、生成和结果查询能力。只有分析工具不算可用。用客户端实际暴露的工具及字段，不凭名称猜接口。
 2. 没装、未授权或无生成能力时，先给 [插件安装与登录指南](https://github.com/renoise-ai/renoise-plugins-official#installation)。支持远程 MCP 的客户端也可按官方说明连接 `https://renoise.ai/api/public/mcp`。登录后重新检查。当前回合同时完成手动包，跳过 CLI 和其他付费服务。不要求用户贴密钥。
-3. 查实时能力，先排除不符合画幅、帧锚点、素材角色、声音、时长、指定模型和排除项的组合。默认显式指定 720p，横版 1280×720，竖版 720×1280。先查 Wan 3.0 及同档低价候选。只需首帧时也比较只支持起始图的模型。按实际片段长度、图片批次、必要声音和复用量询价，选合格且总积分最低者，同价优先更稳的衔接。不要用历史单价代替实时报价，不先生成 1080p 再缩小。指定模型没有 720p 时，给兼容备选和价差，等用户选择，绝不静默换模型或提价。
+3. 先确认本次是否要生成视频。新片默认 HappyWan（`happywan`，显式指定 720p，横版 1280×720，竖版 720×1280）。用户明确选择「精品版」或「可灵 4.5」时，用可灵 4.5 Preview（`kling-4.5-preview`，1080p）。精品版仅变更视频模型和对应分辨率。单说「精致一点」、更换题材、只改题字均不触发升级。续片优先维持已有模型与画幅，保留已验收的镜头。
+   - 用户另指定模型、预算、画质或排除项时，以这些约束为准。先验证当前服务支持的输入模式、分辨率、声音和时长。若要求精品版又限定 720p，或所选模型缺失，给出可用选项与价差，未选定前交付可用素材和手动包。仅在用户要求比价或省预算时按合规组合比较整片成本。
+   - 按实际生成秒数、图片批次、需要计费的参考素材和声音核价。区分已付金额和新增额度，不把历史报价写死。
 4. 说明拟用模型、片长、分辨率和总报价，核对已有授权和预算。额度不明或需追加时先确认，遵循服务的确认流程。仅上传获准使用且必要的素材。经 MCP 提交并记录每段任务标识，按原标识查状态和下载，核对实际文件及结算。缺报价或连接中断时不盲重投，保留已完成片段，未完成部分给手动包。
 
+## 相邻镜头如何接续
+
+- 需要同一主角穿越材质时，前段尾帧和后段首帧共用一张图，写明出入画方向、动作和道具位置。最后动作需要自由展开时可只给首帧。明确要求独立镜头时跳过锁帧。缺少交接图时从已有镜头挑清晰帧，或在自然遮挡处接同方向动作。
+- 分段输出若在端点停步，逐帧检查两侧，裁掉重复与低动量帧，按实际动作轻调各段时长、同步蹄声和接触声。保留刻意的停顿和片尾阅读时间。动作本来连贯就直接接。核对成片总帧数，45 秒 × 24 fps 应为 1080 帧。段数、动物、工艺和题字都由本片决定。
+
 ## 手动包
+
+计划中有视频时默认 `model: happywan` 与 `resolution: 720p`。精品版可用 `tier: premium`。另选模型写入实际型号和分辨率，只有底图时跳过视频模型选择。
 
 根据本片写一个 UTF-8 JSON 计划。用 `python3 "$S/scripts/manual.py" plan.json 新目录` 生成手动包，S 是本技能目录。格式见 [手动包工具](../scripts/manual.py)。交付一页时间表、每张图与逐段视频的独立可复制提示词、相邻镜头用图对应关系、动作、声音和片尾要求。附上允许交付的现有底图。没有图片时用文字描述构图、角色、光位和运动方向，标明待生成的图。平台不支持尾帧时以清晰末帧续拍并在遮挡处剪接。只要单段或只要底图时按范围交付，省略无关环节。无法写文件时直接在对话中列出。只交材料不声称生成成功。用户带回视频后走下文拼接。
 
@@ -17,7 +26,7 @@
 
 ```sh
 S="${CODEX_HOME:-$HOME/.codex}/skills/ink-in-motion"
-for model in mj-v8.2 gpt-image-2.6-sunburst wan3.0-video
+for model in mj-v8.2 gpt-image-2.6-sunburst happywan
 do
   renoise model "$model" --json
 done
@@ -32,10 +41,12 @@ scripts/task.py 一次管理一个独立任务。省略执行参数只在本地�
 ```sh
 python3 "$S/scripts/task.py" mj jobs/texture silk.txt --style sample.jpg --quote
 python3 "$S/scripts/task.py" gpt jobs/end end.txt --ref hero.jpg --quote
-python3 "$S/scripts/task.py" wan jobs/v0 v0.txt --first k0.jpg --last k1.jpg --seconds 9 --quote
+python3 "$S/scripts/task.py" happywan jobs/v0 v0.txt --first k0.jpg --last k1.jpg --seconds 9 --resolution 720p --quote
+# 仅选择精品版时改用以下报价命令
+python3 "$S/scripts/task.py" premium jobs/p0 v0.txt --first k0.jpg --last k1.jpg --seconds 9 --resolution 1080p --quote
 ```
 
-确认属于用户这次要求的正式制作、素材可用于生成、额度可用后，将所需命令的 --quote 换成 --run。在本次授权范围内接续完成每段，不需用户逐条操作。没有参考时删去对应选项。MJ 常有四张候选，逐一看图选用。GPT 用 --ref 锁定主体。静帧默认 2k、16:9。Wan 默认 720p，2–30 整秒。可灵 3–45 整秒。当前脚本的可灵、MAGI-2 仅在明确同意并传入 --resolution 1080p 时启用。首尾帧模式使用 first_frame 和 last_frame，不另传比例或普通图片参考。可灵原声能力以实收文件为准。没有可用图片且明确接受文生视频时可省首尾帧并用 --ratio。单帧模式只给 --first。已有图不裁掉四肢，必要时重新构图，保持相邻帧相同比例和光位。
+确认属于用户这次要求的正式制作、素材可用于生成、额度可用后，将所需命令的 --quote 换成 --run。在本次授权范围内接续完成每段，不需用户逐条操作。没有参考时删去对应选项。MJ 常有四张候选，逐一看图选用。GPT 用 --ref 锁定主体。静帧默认 2k、16:9。脚本默认视频模型 happywan，2–45 整秒。premium 对应可灵 4.5 Preview，3–45 整秒。旧参数 wan 专指 Wan 3.0（2–30 秒），不改变既有任务。旧参数 kling 和 magi 仍需显式传 --resolution 1080p。首尾帧模式使用 first_frame 和 last_frame，不另传比例或普通图片参考。可灵原声能力以实收文件为准。没有可用图片且明确接受文生视频时可省首尾帧并用 --ratio。单帧模式只给 --first。已有图不裁掉四肢，必要时重新构图，保持相邻帧相同比例和光位。
 
 - 每次任务使用独立目录。job.json 保存操作号、输入摘要、任务 ID 与状态。再执行相同 --run 会查同一任务，下载完成直接复用。出现网络异常先看状态。若显示 submitting 且没有 ID，先核对平台任务记录、时间、模型和操作号，确认 ID 后补记再恢复。不要用新目录盲目再投。
 - 状态停在待处理或运行中，按原 ID 继续查询。失败时查 `renoise task get "$id" --json` 与 `renoise account history --limit 100 --json` 的对应 taskId、扣款和退款。曾遇 SYSTEM_MATERIAL_FETCH_FAILED，只有确认终态、确认预算和失败原因后才将输入另存等比例的 与目标匹配的 JPEG、重新上传，在新目录有限重试。不要自动重做全片。
@@ -57,7 +68,7 @@ python3 "$S/scripts/task.py" magi --resolution 1080p jobs/shot1 shot1.txt --ref 
 
 ## 拼接
 
-检查候选动作、实际帧率、同期声。用 `ffprobe -v error -show_entries stream=codec_name,width,height,r_frame_rate,nb_frames,duration -of compact FILE`。可灵有时每段多出交接的一帧，直接按容器时长相加会偏长。下面仅为龙片节奏。羊片曾用 9、10、8、11、7。新片重新分配。
+检查候选动作、实际帧率、同期声。用 `ffprobe -v error -show_entries stream=codec_name,width,height,r_frame_rate,nb_frames,duration -of compact FILE`。HappyWan 与可灵有时每段多出交接的一帧，直接按容器时长相加会偏长。下面仅为龙片节奏。羊片曾用 9、10、8、11、7。新片重新分配。
 
 ```sh
 python3 "$S/scripts/assemble.py" clean.mp4 9=v0.mp4 9=v1.mp4 8=v2.mp4 10=v3.mp4 9=v4.mp4 --check

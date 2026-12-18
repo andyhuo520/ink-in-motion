@@ -1,0 +1,46 @@
+{
+  "title": "金猪纳福",
+  "model": "happywan",
+  "resolution": "720p",
+  "ratio": "16:9",
+  "seconds": 45,
+  "frames": [
+    "Extreme close oblique macro PHOTOGRAPH of an actual traditional Chinese xieyi wet ink painting on warm ivory fibrous Xuan paper under raking late winter sunlight. On the LEFT half, a single charming small Chinese domestic piglet poised to pounce facing RIGHT, full side view. Low round pear-shaped white body, two floppy ink-black ears, a splash of black at the rump, little curly upward tail, four short sturdy legs, round upturned pink snout, tiny dark natural eye. Expressive minimal broad wet black ink washes and dry broken brush hairs, painterly energy. A single REAL Chinese calligraphy brush enters diagonally from top right, a tiny round jewel of glossy translucent scarlet pigment hangs from its tip just in front of the piglet's nose, with a crisp long shadow. Intimate cinematic light and warm slanting shadows of window lattice across cream paper, tangible ink bleeding along fibers, plenty of negative space. Only the droplet glows vermilion. Unlettered and unsigned, edge-to-edge paper, no stamps, no humans or clothing.",
+    "Museum-quality macro product photography. A single tiny, beautifully crafted ivory white porcelain piglet figurine with two floppy deep cobalt painted ears and a delicate hand painted blue plum branch on its rump, round pinkish upturned snout, shiny little black eye, four short finely sculpted legs running RIGHT and a curled tail. Full body in profile, center-left, snout down chasing ONE small jewel-like translucent scarlet pomegranate aril rolling directly in front of it. Inside the shallow curve of an antique Chinese blue and white porcelain dish painted with flowing indigo waves and white spray, pale luminous celadon glaze, sun glints, fine crackle, true contact shadows. Emerald silk just beyond the curved plate rim out of focus. The figurine fills half the width. Dynamic low tracking angle at hoof level, long light, natural scale, extremely tactile, soft amber morning rim light from the left, dreamy bokeh, artisan realism, no human, no text or logo.",
+    "Macro textile art photography of a small sculptural Chinese silk embroidery piglet with volume, caught mid leap toward the RIGHT on deep emerald satin. A single piglet, full side view, plump pearl white silk body, two floppy black embroidered ears, a black patch on its rump, soft rose snout, glinting dark eye, four short running legs and a curly tail. It is following a single luminous red seed the size of a pea in front of its nose. A long crimson silk thread trails from the seed across the satin hills and winds around gold thread leaves. A red embroidered pomegranate flower at the far right. Actual raised Suzhou needlework, individual overlapping glossy silk threads on the body, tiny gold couching stitches, real contact shadows. Side-lit by warm window sun, rich patina, low tracking perspective, diagonal action composition, dramatic shallow depth of field, jewel colors, cinematic still of a real hand crafted object. No text, clothing, stamp or frame.",
+    "A razor sharp macro PHOTOGRAPH of a real three dimensional Chinese folk art scene made from many layers of vermilion red cut paper with burnished gold leaf edges, backlit by glowing amber daylight. ONE miniature sculpted gilded paper piglet running towards the RIGHT in strict side view on a red paper bridge between layers of intricate red cut-out pomegranate branches. Bright luminous gold pig with two folded dark ears, round lifted snout, dark pin eye, curly tail, a round belly and four short trotting legs. One single small ruby red seed on the path just ahead of the pig. Ivory glow behind a large circular paper cutout through which we see light. A strong graphic silhouette, tangible thick fibrous red cut edges, cast shadows from separate physical layers, natural paper grain, deep parallax, cinematic warm chiaroscuro, low macro dolly perspective. No lettering, no humans, no type, no emblem, no pattern on pig.",
+    "Close oblique photograph of an exquisite original Chinese xieyi wet ink painting on warm unbleached ivory Xuan paper. Single little piglet painted with sweeping wet ink washes and fine dry charcoal-black brushwork on the LEFT, natural full side view facing RIGHT. A round white belly, two floppy black ears, black patch on the rump, little corkscrew tail, short sturdy legs, a dark little eye. Its raised pink snout reaches towards ONE ripe vermilion Chinese pomegranate with a crown and ink black leaves resting at the CENTER of the paper. A fine seam on the red fruit, ready to burst. The rightmost third is pure clean empty ivory paper. Poetic Chinese ink painting with broad rich watery strokes and large untouched paper spaces, a few tiny flecks of real gold leaf, paper fibers in raking window light. Intimate full bleed tabletop photography. No text, no brush, no calligraphy, no stamps, no borders, no signatures."
+  ],
+  "shots": [
+    {
+      "seconds": 9,
+      "first": 0,
+      "prompt": "实拍级微距电影，温暖冬日窗光，清晰宣纸纤维，真实湿墨毛边和青花瓷釉开片。9秒连贯长镜头。小猪始终只有一只，黑耳、圆鼻、短腿、卷尾。\n0–2秒，开画朱砂滴当即脱离毛笔落在宣纸上，笔尖提起退出。朱砂弹一下，聚成一颗晶亮的红石榴籽，向右滚。墨猪被惊醒，鼻尖一抖，耳朵弹起，四脚从纸面撑起小小立体身躯。\n2–5秒，机位降到与纸面齐平，紧贴这只水墨小猪向右跟跑。它追着红籽跑，蹄子一前一后落地，有轻重起伏，流动的黑墨在身后收成一缕细细的卷尾。前方真实的青花瓷盘沿进入近景，红籽跳过低低的瓷沿。\n5–9秒，小猪后腿发力跳过瓷沿，镜头跟着越过，白瓷沿掠过镜头。前蹄在盘内触地发出一声清脆瓷响，钴蓝花枝沿白瓷猪身舒展，釉光自鼻尖滑向卷尾。小猪落地屈膝立刻追着同一颗红籽向右跑进尾帧，镜头随行至最后，保持动势。自然遮挡，无平面推拉、叠化、跳切、字或标志。只有纸响、落滴和蹄声，无配乐无人声。",
+      "last": 1
+    },
+    {
+      "seconds": 9,
+      "first": 1,
+      "prompt": "连续9秒一镜到底，实景微距摄影。开画已在运动中，镜头贴着弯曲的青花盘内壁向右弧线跟拍。自始至终一只白瓷小猪，耳朵深蓝、圆鼻短腿、卷尾；始终只有一粒晶莹的红石榴籽，方向从左向右。\n0–3秒，红籽沿弧面向右滚远，瓷猪四蹄错落敲击瓷盘，反光顺着盘底滑行。小猪跑弯道，外侧小蹄一蹬，鼻子向前一拱，将红籽挑高飞过盘沿，自己紧随其后一跃。\n3–6秒，探针镜头跟着翻越白瓷沿，镜头外侧一片金线绣叶近距离擦过，露出盘外的松绿绸缎。小猪追着籽落在绸上，绸面被压下，柔软回弹一道波纹。接触处白瓷釉面依次化成层层缎绣丝光，深蓝的耳朵变成黑色绣线，卷尾保持辨识度。\n6–9秒，回到贴近蹄子的侧跟机位，绣线小猪继续小跑，细密丝束随肌肉起伏闪光，石榴籽轻弹在鼻子前，右前方红线进入，腿仍迈步跑入尾帧。场景和角色真实受力有体积感，清晰的前后视差。无暂停、无叠化、无字幕、无配乐无人声，只有瓷响与柔软绸缎摩擦声。",
+      "last": 2
+    },
+    {
+      "seconds": 9,
+      "first": 2,
+      "prompt": "9秒一镜到底，实拍级中国手工艺微距电影。贴近绣面右移跟拍。始终只有同一只小猪，左至右追同一颗石榴籽。小猪身材短圆、猪鼻圆翘、尾巴打卷，四蹄交替蹬地，耳朵随步子弹动。真实质感、暖逆光、细腻景深。\n0–2.6秒，开画就在奔跑，绿绸凹陷又回弹。猪鼻从籽旁边那根弧形红丝的下方一挑，红线绷直，带动右前方一朵石榴花的绣瓣逐层翻开。镜头沿绷紧的线快速贴近花心。\n2.6–5.6秒，花心露出透着暖金光的圆洞，红籽滚进去，小猪顺势蹬腿一跃跟进。镜头贴着卷尾一起穿过。极近的红绣瓣掠过遮满镜头，遮挡中丝线的捻纹变成红色剪纸的切边。\n5.6–9秒，镜头从纸花另一侧钻出，低机位绕回侧前方，露出金箔折成的同一只小猪，落地屈膝弹起继续朝右小跑。红籽始终在它前面半个鼻子远。层层立体剪纸树枝擦过近景，暖光从圆窗透出，连续跑入尾帧构图。全程流畅，不停步摆拍，无叠化，无平面滑动，无字幕标识。只录细微的蹄声、丝线拉紧和纸叶擦响，无人声无配乐。",
+      "last": 3
+    },
+    {
+      "seconds": 9,
+      "first": 3,
+      "prompt": "9秒连续微距摄影，立体镂空红剪纸小剧场，温暖日光透过真实纸纤维。承接上一个动作，开画金箔小猪立即迈步，一直追着鼻前的那一颗红石榴籽。全程只有一只短腿、圆鼻、卷尾的小猪。\n0–3秒，镜头紧靠纸桥向右跟跑。金猪四蹄交替，身子随步伐起伏。籽滚向右后方的圆窗。小猪追着它跑过拱桥，近景有金边的红纸枝叶依次擦镜，层层视差。\n3–6秒，镜头绕至小猪肩后，红籽从圆窗下沿滚出，小猪用鼻尖顶开挡在窗洞里的两片纸花，纸花沿折痕向两边翻开。镜头紧跟它向前跃进窗外天光。纸边掠过，露出阳光下有竹影的米白宣纸，金箔猪落地时从蹄到背一层层显出柔软水墨笔触与一双黑耳。\n6–9秒，镜头沿纸面绕回侧前方，红籽滚到一颗比猪头略大的红石榴底部停住，藏进果实底部阴影。小猪快步跟上，抬鼻轻嗅，视线回落到右侧的石榴。保持果皮完整，进入尾帧时耳朵仍在轻动。右侧宣纸留白。只有纸响、轻蹄声，禁止配乐、人声、文字、标志、叠化或平面滑动。",
+      "last": 4
+    },
+    {
+      "seconds": 9,
+      "first": 4,
+      "prompt": "一镜到底9秒，中国写意水墨与真实微距的结合，温润午后窗光，手工宣纸纤维清晰。画面中始终只有原来的一只黑耳小墨猪和右侧的一颗石榴。小猪身上保留浅灰墨晕和笔触，卷尾、圆鼻、短腿和身形不变。全程画面最右四分之一留空白宣纸。\n0–2秒，小猪放低头嗅石榴，耳朵颤一下，前蹄向前迈一小步，鼻子抵住石榴左侧。机位贴着宣纸缓缓靠近鼻尖。\n2–4秒，后腿蹬地，猪鼻由下向上用力一拱，石榴顺着自然裂缝咔嚓一声裂成两瓣，果皮向外掀开，露出满满的晶莹红籽。两瓣切面朝镜头，分开后稳稳落在原处。三四粒红籽从果内弹出，蹦跳滚到猪蹄前。\n4–6秒，猪鼻退开，小猪歪头看滚动的籽，开心地抬起鼻子，眨眼。镜头轻轻后拉，回到与首帧相近的构图。小猪在左，裂开的两瓣石榴和几颗籽位于画面中间偏下，右侧大块留白。\n6–9秒，两瓣石榴保持敞开，红色果肉始终可见，绝不重新合拢或出现新果子。小猪满足地轻抖耳朵，尾尖轻摆，暖窗影极缓慢掠过纸面，镜头稳住。只收轻嗅、果壳脆响与红籽滚动声。无配乐、无人声、无毛笔入画、无任何题字和印章。"
+    }
+  ],
+  "ending": "鼻尖拱开石榴，露出两瓣果肉，红籽滚到猪蹄边。确认动作完成后，在右侧留白竖写一列「金猪纳福」。这支成片从 42.04 秒起笔，书写 1.5 秒。复拍时按实际留白和动作调整。"
+}
