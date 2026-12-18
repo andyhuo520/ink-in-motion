@@ -26,7 +26,7 @@
 
 | [![一线迎春 · 马羊接力](docs/stills/relay.jpg)](https://andyhuo520.github.io/ink-in-motion/#relay)<br>**[一线迎春 · 马羊接力](https://andyhuo520.github.io/ink-in-motion/#relay)** · 45 秒 | [![一线迎春 · 快剪](docs/stills/relay-fast.jpg)](https://andyhuo520.github.io/ink-in-motion/#relay-fast)<br>**[一线迎春 · 快剪](https://andyhuo520.github.io/ink-in-motion/#relay-fast)** · 30 秒 | [![龙腾四海 · 龙年大吉](docs/stills/dragon-credit.jpg)](https://andyhuo520.github.io/ink-in-motion/#dragon-credit)<br>**[龙腾四海 · 龙年大吉](https://andyhuo520.github.io/ink-in-motion/#dragon-credit)** · 45 秒 |
 |:---:|:---:|:---:|
-| [![三阳开泰 · 羊年大吉](docs/stills/goat-credit.jpg)](https://andyhuo520.github.io/ink-in-motion/#goat-credit)<br>**[三阳开泰 · 羊年大吉](https://andyhuo520.github.io/ink-in-motion/#goat-credit)** · 45 秒 | [![小羊 · 剪纸](docs/stills/sun-first.jpg)](https://andyhuo520.github.io/ink-in-motion/#sun-first)<br>**[小羊 · 剪纸](https://andyhuo520.github.io/ink-in-motion/#sun-first)** · 21 秒 | [![小羊 · 山水长卷](docs/stills/sun-before.jpg)](https://andyhuo520.github.io/ink-in-motion/#sun-before)<br>**[小羊 · 山水长卷](https://andyhuo520.github.io/ink-in-motion/#sun-before)** · 45 秒 |
+| [![三阳开泰 · 羊年大吉](docs/stills/goat-credit.jpg)](https://andyhuo520.github.io/ink-in-motion/#goat-credit)<br>**[三阳开泰 · 羊年大吉](https://andyhuo520.github.io/ink-in-motion/#goat-credit)** · 45 秒 | [![小羊 · 剪纸](docs/stills/sun-first.jpg)](https://andyhuo520.github.io/ink-in-motion/#sun-first)<br>**[小羊 · 剪纸](https://andyhuo520.github.io/ink-in-motion/#sun-first)** · 20.5 秒 | [![小羊 · 山水长卷](docs/stills/sun-before.jpg)](https://andyhuo520.github.io/ink-in-motion/#sun-before)<br>**[小羊 · 山水长卷](https://andyhuo520.github.io/ink-in-motion/#sun-before)** · 45 秒 |
 
 ### 校园里的小狮子
 
