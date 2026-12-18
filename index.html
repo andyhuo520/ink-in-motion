@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>万物入画 · Ink in Motion</title>
-<meta name="description" content="跟着墨虾、玉兔、白鹤与游龙，一起穿过纸、绣、瓷、漆的微观世界。点击剧照播放完整短片。">
+<meta name="description" content="跟着金猪、墨虾、玉兔与游龙，穿过宣纸、青花瓷与刺绣的微观世界。点击剧照播放完整短片。">
 <style>
 :root{--paper:#f6f3ec;--ink:#172e29;--muted:#586760;--red:#a93220;--line:#d3d6c9}
 *{box-sizing:border-box}
@@ -38,13 +38,13 @@ footer{margin:52px auto 0;border-top:1px solid var(--line);padding:26px 0;color:
 @media(max-width:580px){header{height:68px}.logo{font-size:20px;gap:8px}.seal{width:34px;height:34px;font-size:20px}nav{gap:12px;font-size:13px}#filters button{padding:5px 10px}#filters{gap:1px}#grid{grid-template-columns:1fr 1fr;gap:20px 11px}h3{font-size:15px}.time{bottom:4px;right:4px;font-size:10px;padding:2px 4px}.meta{margin-top:6px}h2{font-size:23px}footer{gap:6px;font-size:12px}}
 </style>
 <header><a class="logo" href="./"><span class="seal">画</span>万物入画 <small>Ink in Motion</small></a><nav><a href="https://github.com/andyhuo520/ink-in-motion#start">使用指南</a><a href="https://github.com/andyhuo520/ink-in-motion">GitHub ↗</a></nav></header>
-<main><section class="hero"><video id="player" controls playsinline preload="none"></video>
-<div aria-live="polite"><div class="eyebrow" id="tag"></div><h1 id="title"></h1><p id="desc"></p><div class="by"><button class="action" id="play">▶　播放全片</button><a id="file" download>下载 MP4 ↓</a></div></div></section>
-<div class="head"><h2>短片集<span id="count"></span></h2><div id="filters" role="group" aria-label="选择题材"></div></div>
+<main><section class="hero"><video id="player" controls playsinline preload="metadata"></video>
+<div aria-live="polite"><div class="eyebrow" id="tag"></div><h1 id="title"></h1><p id="desc"></p><p id="details" style="font-size:14px"></p><div class="by"><button class="action" id="play">▶　播放全片</button><a id="file" download>下载 MP4 ↓</a></div></div></section>
+<div class="head"><h2>精选短片<span id="count"></span></h2><div id="filters" role="group" aria-label="选择题材"></div></div>
 <section id="grid" aria-label="全部短片"></section></main>
-<footer><span>ByBerryxia　·　校园短片为独立创作演示</span><a href="https://github.com/andyhuo520/ink-in-motion#start">用万物入画制作你的短片 ↗</a></footer>
+<footer><span>ByBerryxia　·　万物入画</span><a href="https://github.com/andyhuo520/ink-in-motion#start">用万物入画制作你的短片 ↗</a></footer>
 <script>
-const films=[{"id": "spring", "title": "玉兔迎春", "category": "新春", "desc": "雪夜里，玉兔敲响小鼓，鼓点催开枝头春色。", "duration": 45}, {"id": "shrimp", "title": "一跃生花 · 墨虾", "category": "水墨", "desc": "两根虾须挑起花红，纸上留一行手写题字。", "duration": 30}, {"id": "dragon", "title": "龙腾四海", "category": "生肖", "desc": "追着一粒朱砂珠，穿过绣面、剪纸与画卷。", "duration": 45}, {"id": "crane", "title": "鹤舞朝阳", "category": "水墨", "desc": "白鹤飞过青花瓷、苏绣和描金折扇，衔起一滴朱砂，点出朝阳。", "duration": 45}, {"id": "goat", "title": "三阳开泰", "category": "生肖", "desc": "三羊在宣纸上相遇，一抹朱砂染红日轮。", "duration": 45}, {"id": "horse", "title": "一马当先", "category": "生肖", "desc": "青铜马蹄踏起墨花，金鸟与骏马同行。", "duration": 45}, {"id": "deer", "title": "鹿报平安", "category": "水墨", "desc": "麋鹿跃出立体书，把金星送回圣诞树梢。", "duration": 45}, {"id": "lantern", "title": "小兔点春灯", "category": "新春", "desc": "小兔跃过剪纸拱桥，追着金铃去点春灯。", "duration": 45}, {"id": "rabbit", "title": "春归 · 纸上灯河", "category": "新春", "desc": "兔影掠过起伏的纸面，万家灯火汇成一条河。", "duration": 45}, {"id": "gold", "title": "一跃生花 · 琉璃虾", "category": "新春", "desc": "小红虾游过灯河，在荷苞前停了一瞬。", "duration": 30}, {"id": "relay", "title": "一线迎春 · 马羊接力", "category": "新春", "desc": "一团红线从马蹄边滚到小羊脚下。", "duration": 45}, {"id": "relay-fast", "title": "一线迎春 · 快剪", "category": "新春", "desc": "马蹄刚刚抬起，小羊已经接住了那团红线。", "duration": 30}, {"id": "shrimp-text", "title": "一跃生花 · 双题", "category": "水墨", "desc": "虾须蘸过朱红，画尾落下两行题字。", "duration": 30}, {"id": "sun", "title": "小羊把太阳拆了 · 点日", "category": "生肖", "desc": "小羊带着一轮红日，从绣面跑回画卷。", "duration": 45}, {"id": "sun-before", "title": "小羊 · 山水长卷", "category": "生肖", "desc": "案上的山水卷轴里，小羊追着红球跑。", "duration": 45}, {"id": "sun-first", "title": "小羊 · 剪纸", "category": "生肖", "desc": "红纸镂出羊角，太阳从云纹间升起。", "duration": 20.5}, {"id": "lion", "title": "小狮子追金蜂 · 金句", "category": "校园", "desc": "一只金蜂领路，小狮子把校园里的句子串成故事。", "duration": 45}, {"id": "labels", "title": "小狮子 · 双语织标", "category": "校园", "desc": "琴键一响，洋红织标写下中英文场景名。", "duration": 45}, {"id": "lion-orig", "title": "小狮子追金蜂", "category": "校园", "desc": "跟着小狮子，从书页间跑进广州斐特思校园。", "duration": 45}, {"id": "muse", "title": "小狮子 · Muse Video 2", "category": "校园", "desc": "追着金蜂跑上绿茵场，一只足球拦住了去路。", "duration": 45}, {"id": "compare", "title": "小狮子 · 双屏放映", "category": "校园", "desc": "可灵与 Muse Video 2 同屏穿越校园。", "duration": 45}, {"id": "lanzhou", "title": "一燕过金城", "category": "文旅", "desc": "从一碗牛肉面飞过黄河、中山桥，遇见铜奔马。", "duration": 45}, {"id": "river", "title": "一河一碗", "category": "文旅", "desc": "拉面师傅两手一抻，一条面牵出一座兰州城。", "duration": 30}, {"id": "noodles", "title": "一面千里", "category": "文旅", "desc": "从碗沿到桥头，夕阳穿过中山桥的钢梁。", "duration": 45}, {"id": "dragon-credit", "title": "龙腾四海 · 龙年大吉", "category": "生肖", "desc": "游龙归入画纸，题上四字贺词与片尾署名。", "duration": 45}, {"id": "goat-credit", "title": "三阳开泰 · 羊年大吉", "category": "生肖", "desc": "三羊迎日，双题贺岁，画角落款。", "duration": 45}, {"id": "muse-clean", "title": "小狮子 · 无字版", "category": "校园", "desc": "保留校园追逐的原始节奏，跟着小狮子一路奔跑。", "duration": 45}], el=id=>document.getElementById(id), video=el('player')
+const films=[{"id": "pig", "title": "金猪纳福", "category": "生肖", "duration": 45, "desc": "墨猪追着一粒石榴籽跃进瓷盘，挑开绣花，穿过纸窗。回到宣纸上，它用鼻尖拱开了石榴。"}, {"id": "shrimp", "title": "一跃生花 · 墨虾", "category": "水墨", "desc": "两根虾须挑起花红，纸上留一行手写题字。", "duration": 30}, {"id": "spring", "title": "玉兔迎春", "category": "新春", "desc": "雪夜里，玉兔敲响小鼓，鼓点催开枝头春色。", "duration": 45}, {"id": "dragon", "title": "龙腾四海", "category": "生肖", "desc": "追着一粒朱砂珠，穿过绣面、剪纸与画卷。", "duration": 45}, {"id": "goat", "title": "三阳开泰", "category": "生肖", "desc": "三羊在宣纸上相遇，一抹朱砂染红日轮。", "duration": 45}, {"id": "horse", "title": "一马当先", "category": "生肖", "desc": "青铜马蹄踏起墨花，金鸟与骏马同行。", "duration": 45}], el=id=>document.getElementById(id), video=el('player')
 let category='全部'
 const time=r=>'00:'+String(r.duration).padStart(2,'0'), current=()=>films.find(x=>'#'+x.id===location.hash)||films[0]
 function grid(){
@@ -62,10 +62,12 @@ function show(){
  el('title').textContent=x.title
  el('tag').textContent='短片放映　/　'+x.category+'　·　'+time(x)
  el('desc').textContent=x.desc
+ el('details').textContent=x.id==='pig'?'MJ 底图 · HappyWan 720p':''
+ el('details').hidden=x.id!=='pig'
  document.title=x.title+' | 万物入画'
  grid()
 }
-for(const c of ['全部','水墨','生肖','新春','校园','文旅']){
+for(const c of ['全部',...new Set(films.map(x=>x.category))]){
  const b=document.createElement('button')
  b.textContent=c
  b.onclick=()=>{category=c;grid()}
