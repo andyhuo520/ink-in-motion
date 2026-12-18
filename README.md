@@ -1,5 +1,7 @@
 # 万物入画 · Ink in Motion
 
+**简体中文** · [English](README.en.md)
+
 一只小企鹅追着信滑过青花盘。它伸鳍勾住金线，坚硬的瓷鳍从尖端开始，一针针织成了柔软的丝绣。
 
 **[▶ 观看《见字如面》](https://andyhuo520.github.io/ink-in-motion/#penguin)**　·　[安装与使用](#start)　·　[下载 Skill](https://github.com/andyhuo520/ink-in-motion/releases/latest/download/ink-in-motion.zip)　·　[材质融合示例](examples/penguin/)

@@ -1,5 +1,7 @@
 # 鹤舞朝阳
 
+**简体中文** · [English](README.en.md)
+
 画幅 16:9。底图按 K 编号准备，有可用图片时直接复用。
 
 [K0](k0.txt) · [K1](k1.txt) · [K2](k2.txt) · [K3](k3.txt) · [K4](k4.txt)

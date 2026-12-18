@@ -1,5 +1,7 @@
 # 见字如面 · 材质融合版
 
+**简体中文** · [English](README.en.md)
+
 [▶ 播放 45 秒全片](https://andyhuo520.github.io/ink-in-motion/#penguin) · [下载成片与片尾素材](https://andyhuo520.github.io/ink-in-motion/films/penguin.mp4) · [材质融合方法](https://github.com/andyhuo520/ink-in-motion/blob/main/skills/ink-in-motion/references/material.md)
 
 风卷走一封信，小企鹅伸鳍去够。看 14 秒处，鳍根还映着瓷光，鳍尖已经被金线拉弯。红纱围巾和信封一直在画面里，帮观众认出同一只企鹅和它的目标。本片为非官方创意练习。

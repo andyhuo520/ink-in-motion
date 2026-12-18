@@ -1,5 +1,7 @@
 # 金猪纳福
 
+**简体中文** · [English](README.en.md)
+
 [▶ 观看 45 秒成片](https://andyhuo520.github.io/ink-in-motion/#pig) · [下载手动包](https://github.com/andyhuo520/ink-in-motion/releases/latest/download/pig-manual.zip)
 
 墨猪追着一粒石榴籽跃进瓷盘、挑开绣花，化作金猪穿窗回到宣纸。点击下方图片查看原尺寸交接帧。
