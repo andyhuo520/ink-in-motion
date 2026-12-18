@@ -1,0 +1,7 @@
+interface:
+  display_name: "万物入画 · Ink in Motion"
+  short_description: "动物与生肖默认经典水墨，可选萌版、新春、品牌、校园和文旅微距片"
+  default_prompt: "用 $ink-in-motion 做一支仙鹤水墨微距短片，45 秒，结尾只留手写题字。"
+
+policy:
+  allow_implicit_invocation: true
