@@ -25,6 +25,8 @@ def build(plan):
     readme = [f'# {title}', '', f'画幅 {ratio}。底图按 K 编号准备，有可用图片时直接复用。']
     if frames:
         readme += ['', ' · '.join(f'[K{i}](k{i}.txt)' for i in range(len(frames)))]
+    if 'reuse_tail' in plan and not shots:
+        raise ValueError('复用片尾需要提供新增镜头')
     if shots:
         tier = plan.get('tier', 'standard')
         if tier not in ('standard', 'premium'):
@@ -58,10 +60,27 @@ def build(plan):
             files[f'v{i}.txt'] = text(shot['prompt'])
             readme.append(f"| {start}–{start+duration} | [V{i}](v{i}.txt) | {anchor('first')} | {anchor('last')} |")
             start += duration
-        if start != plan.get('seconds', 45):
-            raise ValueError('各段合计须等于成片秒数，片尾已包含在内')
-        readme += ['', '## 合片', '', text(plan['ending']), '',
-                   '按表拼接，先核对动作方向和声音，再去掉接缝处的重复帧。片尾留在最后一段内。默认导出 24 fps、H.264 MP4，有声时使用 AAC。']
+        seconds = plan.get('seconds', 45)
+        if 'reuse_tail' in plan:
+            tail = plan['reuse_tail']
+            if not isinstance(tail, dict):
+                raise ValueError('reuse_tail 应指定片源、帧率、起帧和帧数')
+            source = text(tail['source'])
+            fps, first, count = tail['fps'], tail['start'], tail['frames']
+            if (any(type(x) is not int for x in (fps, first, count, seconds))
+                    or fps < 1 or first < 0 or count < 1 or not 0 < count < seconds * fps):
+                raise ValueError('请检查原片起帧、保留帧数、整数帧率及成片秒数')
+            target = seconds * fps - count
+            readme += ['', f'上表按生成时间排列，共 {start} 秒。保留的片尾无需生成。', '',
+                       '## 合片', '', text(plan['ending']), '',
+                       f'按 {fps} fps 将新镜头剪至 {target} 帧，再接入「{source}」的第 '
+                       f'{first}–{first + count - 1} 帧（从 0 计，含首尾，共 {count} 帧）。'
+                       f'检查交界动作与原声。成片 {seconds} 秒，共 {seconds * fps} 帧。']
+        else:
+            if start != seconds:
+                raise ValueError('各段合计须等于成片秒数，片尾已包含在内')
+            readme += ['', '## 合片', '', text(plan['ending']), '',
+                       '按表拼接，先核对动作方向和声音，再去掉接缝处的重复帧。片尾留在最后一段内。默认导出 24 fps、H.264 MP4，有声时使用 AAC。']
     files['README.md'] = '\n'.join(readme)
     files['plan.json'] = json.dumps(plan, ensure_ascii=False, indent=2)
     return files

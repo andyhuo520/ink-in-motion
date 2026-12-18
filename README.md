@@ -1,8 +1,8 @@
 # 万物入画 · Ink in Motion
 
-一滴朱砂落在宣纸上，变成一粒石榴籽。小墨猪追着它跃进青花瓷盘，挑开绣花，穿过一扇剪纸圆窗。
+一只小企鹅追着信滑过青花盘。它伸鳍勾住金线，坚硬的瓷鳍从尖端开始，一针针织成了柔软的丝绣。
 
-**[▶ 观看《金猪纳福》](https://andyhuo520.github.io/ink-in-motion/#pig)**　·　[安装与使用](#start)　·　[下载 Skill](https://github.com/andyhuo520/ink-in-motion/releases/latest/download/ink-in-motion.zip)　·　[金猪手动包](examples/pig/)　·　[仙鹤手动包](examples/crane/)
+**[▶ 观看《见字如面》](https://andyhuo520.github.io/ink-in-motion/#penguin)**　·　[安装与使用](#start)　·　[下载 Skill](https://github.com/andyhuo520/ink-in-motion/releases/latest/download/ink-in-motion.zip)　·　[材质融合示例](examples/penguin/)
 
 给出一个生肖、动物、校名或城市，万物入画会围绕主角的动作设计故事和转场。默认横屏 16∶9，45 秒含片尾。可以直接制作成片，也可以只取分镜或生成提示词。
 
@@ -11,7 +11,19 @@
 | 默认版 | HappyWan | 720p | 做一支《金猪纳福》，片尾只写一列行楷。 |
 | 精品版 | 可灵 4.5 Preview | 1080p | 精品版，龙。让它追着朱砂珠穿过绣面。 |
 
-## [短片集 · 19 支](https://andyhuo520.github.io/ink-in-motion/)
+## [短片集 · 20 支](https://andyhuo520.github.io/ink-in-motion/)
+
+### 见字如面 · 材质融合 · 45 秒
+
+[![金线牵住企鹅的鳍尖，鳍根仍是青花瓷](docs/stills/penguin.jpg)](https://andyhuo520.github.io/ink-in-motion/#penguin)
+
+[▶ 播放全片](https://andyhuo520.github.io/ink-in-motion/#penguin)　·　[查看 9 张关键帧与 8 段提示词](examples/penguin/)　·　[下载手动包](https://github.com/andyhuo520/ink-in-motion/releases/latest/download/penguin-manual.zip)
+
+试着在第 14 秒暂停，看看瓷光和针脚怎样在同一只鳍上相接。全片由漆入瓷、由瓷入绣，越过剪纸桥后踏墨归来。最后约 9.33 秒保留原版折纸小企鹅和行楷落款。这是一支非官方创意短片。
+
+> 像《见字如面》那样，只让墨虾触到绣线的那一截虾须变成金丝。保留原来的水墨片尾。
+
+[材质融合](skills/ink-in-motion/references/material.md) 可以只用一次。若主角必须保真，可让触到的纸或线发生变化。只换地点、借运镜或改落款时跳过。
 
 ### 金猪纳福 · 45 秒
 
@@ -45,7 +57,7 @@
 
 ### 1. 连接 Renoise MCP
 
-自动生成默认使用 **Renoise MCP**。已连接且能查询生成模型的用户可以直接安装 Skill。只想自己生成素材，可跳到 [手动模式](#manual)。
+自动生成默认使用 **Renoise MCP**。首次使用请打开 [Renoise MCP 安装页](https://renoise.ai/mcp?utm_source=berryxia&utm_medium=skill&utm_campaign=ink-in-motion)，选择所用客户端并登录。已连接且能查询生成模型的用户可以直接安装 Skill。只想自己生成素材，可跳到 [手动模式](#manual)。
 
 **Codex** 用户在终端添加官方插件市场。
 
@@ -62,7 +74,7 @@ claude plugin marketplace add renoise-ai/renoise-plugins-official
 claude plugin install renoise@renoise-plugins-official
 ```
 
-在 Claude Code 中输入 `/mcp`，选择 `plugin:renoise:renoise`，在浏览器完成登录。其他客户端请参阅 [官方安装指南](https://github.com/renoise-ai/renoise-plugins-official#installation)。
+在 Claude Code 中输入 `/mcp`，选择 `plugin:renoise:renoise`，在浏览器完成登录。其他客户端请参阅 [Renoise 官方安装指南](https://renoise.ai/mcp?utm_source=berryxia&utm_medium=skill&utm_campaign=ink-in-motion)。
 
 ### 2. 安装万物入画
 
@@ -89,6 +101,8 @@ cp -R ink-in-motion/skills/ink-in-motion ~/.agents/skills/
 |---|---|
 | 传统生肖 | 龙。让它追着朱砂珠穿过绣面，片尾写「龙腾四海」。 |
 | [醒春版](skills/ink-in-motion/references/awakening.md) | 醒春版，猪。让它从年画木版里醒来，拱通一道春水，再回到木版。 |
+| [材质融合](skills/ink-in-motion/references/material.md) | 让墨虾跃入青花盘，虾须勾住绣线后，从头到尾逐节织成金线虾。 |
+| 保持原材质 | 全程保留吉祥物的漆面，只让它拉住的绣线编成桥。 |
 | 只借一种手法 | 保留现有故事，只借《醒春》中间音乐退下、角色相互回应的节奏。 |
 | 萌兔新春 | 用那只绒兔做《玉兔迎春》，让它敲鼓催花。 |
 | 节日动物 | 来一只圣诞麋鹿，让它把星星送上树梢。 |
@@ -106,6 +120,7 @@ cp -R ink-in-motion/skills/ink-in-motion ~/.agents/skills/
 
 - 优先复用已有素材。需要底图时按材质和角色要求选 MJ 或 GPT Image。默认使用 HappyWan 720p。只有选择精品版或指定可灵 4.5 时才用可灵 4.5 Preview 1080p。也可明确指定其他模型。
 - 生成前列明模型、时长和预计积分。若指定的画质和模型不兼容，会列出可选方案与价差，等你选择。只改字幕或落款时直接处理已有影片。
+- 《见字如面》用 GPT Image 补了七张关键帧。HappyWan 720p 新生成 36 秒视频，实付 648 积分，剪至 856 帧后接回原片末尾 224 帧。
 - 《金猪纳福》的视频生成实付 810 积分，含先行样片，复用已有底图。价格以当次服务报价为准。放映页统一提供 720p 视频。
 
 <a id="manual"></a>
@@ -114,7 +129,7 @@ cp -R ink-in-motion/skills/ink-in-motion ~/.agents/skills/
 
 没有安装或无法连接 MCP 时，Skill 会先给安装入口，并在当次对话交付可复制的手动生成材料。也可以直接说「只给我手动包，不联网」。
 
-也可下载 [《鹤舞朝阳》手动包](https://github.com/andyhuo520/ink-in-motion/releases/latest/download/crane-manual.zip)，按[仙鹤示例](examples/crane/)分四段制作。以下以金猪为例。
+可先试 [《见字如面》的瓷转绣](examples/penguin/)，或下载 [《金猪纳福》手动包](https://github.com/andyhuo520/ink-in-motion/releases/latest/download/pig-manual.zip) 和 [《鹤舞朝阳》手动包](https://github.com/andyhuo520/ink-in-motion/releases/latest/download/crane-manual.zip)，按[仙鹤示例](examples/crane/)分四段制作。以下以金猪为例。
 
 1. 打开 [《金猪纳福》手动包](examples/pig/)，保存 K0 至 K4 五张底图，或使用对应提示词重新生成。
 2. 在 HappyWan 中选择 720p，按表依次提交五段，每段 9 秒。前四段传入相邻的首尾帧，最后一段只传 K4 作首帧。
