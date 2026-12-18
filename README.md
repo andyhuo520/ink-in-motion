@@ -2,7 +2,7 @@
 
 一滴朱砂落在宣纸上，变成一粒石榴籽。小墨猪追着它跃进青花瓷盘，挑开绣花，穿过一扇剪纸圆窗。
 
-**[▶ 观看《金猪纳福》](https://andyhuo520.github.io/ink-in-motion/#pig)**　·　[安装与使用](#start)　·　[下载 Skill](https://github.com/andyhuo520/ink-in-motion/releases/latest/download/ink-in-motion.zip)　·　[金猪手动包](examples/pig/)
+**[▶ 观看《金猪纳福》](https://andyhuo520.github.io/ink-in-motion/#pig)**　·　[安装与使用](#start)　·　[下载 Skill](https://github.com/andyhuo520/ink-in-motion/releases/latest/download/ink-in-motion.zip)　·　[金猪手动包](examples/pig/)　·　[仙鹤手动包](examples/crane/)
 
 给出一个生肖、动物、校名或城市，万物入画会围绕主角的动作设计故事和转场。默认横屏 16∶9，45 秒含片尾。可以直接制作成片，也可以只取分镜或生成提示词。
 
@@ -11,13 +11,33 @@
 | 默认版 | HappyWan | 720p | 做一支《金猪纳福》，片尾只写一列行楷。 |
 | 精品版 | 可灵 4.5 Preview | 1080p | 精品版，龙。让它追着朱砂珠穿过绣面。 |
 
-## [精选短片](https://andyhuo520.github.io/ink-in-motion/)
+## [短片集 · 19 支](https://andyhuo520.github.io/ink-in-motion/)
 
-| [![金猪纳福](docs/stills/pig.jpg)](https://andyhuo520.github.io/ink-in-motion/#pig)<br>**[金猪纳福](https://andyhuo520.github.io/ink-in-motion/#pig)** · 45 秒 | [![一跃生花 · 墨虾](docs/stills/shrimp.jpg)](https://andyhuo520.github.io/ink-in-motion/#shrimp)<br>**[一跃生花 · 墨虾](https://andyhuo520.github.io/ink-in-motion/#shrimp)** · 30 秒 | [![玉兔迎春](docs/stills/spring.jpg)](https://andyhuo520.github.io/ink-in-motion/#spring)<br>**[玉兔迎春](https://andyhuo520.github.io/ink-in-motion/#spring)** · 45 秒 |
+### 金猪纳福 · 45 秒
+
+[![金猪纳福](docs/stills/pig.jpg)](https://andyhuo520.github.io/ink-in-motion/#pig)
+
+[▶ 播放全片](https://andyhuo520.github.io/ink-in-motion/#pig)　·　[查看 5 张底图与逐段提示词](examples/pig/)
+
+《金猪纳福》采用 MJ 底图和 HappyWan 720p。前四段共用相邻交接帧，最后一段只给首帧，留出小猪拱开石榴的动作空间。
+
+### 玉兔、墨虾与游龙
+
+| [![玉兔迎春](docs/stills/spring.jpg)](https://andyhuo520.github.io/ink-in-motion/#spring)<br>**[玉兔迎春](https://andyhuo520.github.io/ink-in-motion/#spring)** · 45 秒 | [![一跃生花 · 墨虾](docs/stills/shrimp.jpg)](https://andyhuo520.github.io/ink-in-motion/#shrimp)<br>**[一跃生花 · 墨虾](https://andyhuo520.github.io/ink-in-motion/#shrimp)** · 30 秒 | [![龙腾四海](docs/stills/dragon.jpg)](https://andyhuo520.github.io/ink-in-motion/#dragon)<br>**[龙腾四海](https://andyhuo520.github.io/ink-in-motion/#dragon)** · 45 秒 |
 |:---:|:---:|:---:|
-| [![龙腾四海](docs/stills/dragon.jpg)](https://andyhuo520.github.io/ink-in-motion/#dragon)<br>**[龙腾四海](https://andyhuo520.github.io/ink-in-motion/#dragon)** · 45 秒 | [![三阳开泰](docs/stills/goat.jpg)](https://andyhuo520.github.io/ink-in-motion/#goat)<br>**[三阳开泰](https://andyhuo520.github.io/ink-in-motion/#goat)** · 45 秒 | [![一马当先](docs/stills/horse.jpg)](https://andyhuo520.github.io/ink-in-motion/#horse)<br>**[一马当先](https://andyhuo520.github.io/ink-in-motion/#horse)** · 45 秒 |
+| [![小兔点春灯](docs/stills/lantern.jpg)](https://andyhuo520.github.io/ink-in-motion/#lantern)<br>**[小兔点春灯](https://andyhuo520.github.io/ink-in-motion/#lantern)** · 45 秒 | [![春归 · 纸上灯河](docs/stills/rabbit.jpg)](https://andyhuo520.github.io/ink-in-motion/#rabbit)<br>**[春归 · 纸上灯河](https://andyhuo520.github.io/ink-in-motion/#rabbit)** · 45 秒 | [![一跃生花 · 琉璃虾](docs/stills/gold.jpg)](https://andyhuo520.github.io/ink-in-motion/#gold)<br>**[一跃生花 · 琉璃虾](https://andyhuo520.github.io/ink-in-motion/#gold)** · 30 秒 |
 
-《金猪纳福》采用 MJ 底图和 HappyWan 720p。前四段共用相邻交接帧，最后一段只给首帧，留出小猪拱开石榴的动作空间。[查看 5 张底图与逐段提示词](examples/pig/)
+### 从宣纸到实物
+
+| [![鹤舞朝阳](docs/stills/crane.jpg)](https://andyhuo520.github.io/ink-in-motion/#crane)<br>**[鹤舞朝阳](https://andyhuo520.github.io/ink-in-motion/#crane)** · 45 秒 | [![三阳开泰](docs/stills/goat.jpg)](https://andyhuo520.github.io/ink-in-motion/#goat)<br>**[三阳开泰](https://andyhuo520.github.io/ink-in-motion/#goat)** · 45 秒 | [![一马当先](docs/stills/horse.jpg)](https://andyhuo520.github.io/ink-in-motion/#horse)<br>**[一马当先](https://andyhuo520.github.io/ink-in-motion/#horse)** · 45 秒 |
+|:---:|:---:|:---:|
+| [![鹿报平安](docs/stills/deer.jpg)](https://andyhuo520.github.io/ink-in-motion/#deer)<br>**[鹿报平安](https://andyhuo520.github.io/ink-in-motion/#deer)** · 45 秒 | [![一跃生花 · 双题](docs/stills/shrimp-text.jpg)](https://andyhuo520.github.io/ink-in-motion/#shrimp-text)<br>**[一跃生花 · 双题](https://andyhuo520.github.io/ink-in-motion/#shrimp-text)** · 30 秒 | [![小羊把太阳拆了 · 点日](docs/stills/sun.jpg)](https://andyhuo520.github.io/ink-in-motion/#sun)<br>**[小羊把太阳拆了 · 点日](https://andyhuo520.github.io/ink-in-motion/#sun)** · 45 秒 |
+
+### 辞旧迎新与生肖贺岁
+
+| [![一线迎春 · 马羊接力](docs/stills/relay.jpg)](https://andyhuo520.github.io/ink-in-motion/#relay)<br>**[一线迎春 · 马羊接力](https://andyhuo520.github.io/ink-in-motion/#relay)** · 45 秒 | [![一线迎春 · 快剪](docs/stills/relay-fast.jpg)](https://andyhuo520.github.io/ink-in-motion/#relay-fast)<br>**[一线迎春 · 快剪](https://andyhuo520.github.io/ink-in-motion/#relay-fast)** · 30 秒 | [![龙腾四海 · 龙年大吉](docs/stills/dragon-credit.jpg)](https://andyhuo520.github.io/ink-in-motion/#dragon-credit)<br>**[龙腾四海 · 龙年大吉](https://andyhuo520.github.io/ink-in-motion/#dragon-credit)** · 45 秒 |
+|:---:|:---:|:---:|
+| [![三阳开泰 · 羊年大吉](docs/stills/goat-credit.jpg)](https://andyhuo520.github.io/ink-in-motion/#goat-credit)<br>**[三阳开泰 · 羊年大吉](https://andyhuo520.github.io/ink-in-motion/#goat-credit)** · 45 秒 | [![小羊 · 剪纸](docs/stills/sun-first.jpg)](https://andyhuo520.github.io/ink-in-motion/#sun-first)<br>**[小羊 · 剪纸](https://andyhuo520.github.io/ink-in-motion/#sun-first)** · 20.5 秒 | [![小羊 · 山水长卷](docs/stills/sun-before.jpg)](https://andyhuo520.github.io/ink-in-motion/#sun-before)<br>**[小羊 · 山水长卷](https://andyhuo520.github.io/ink-in-motion/#sun-before)** · 45 秒 |
 
 <a id="start"></a>
 
@@ -93,6 +113,8 @@ cp -R ink-in-motion/skills/ink-in-motion ~/.agents/skills/
 ## 手动模式
 
 没有安装或无法连接 MCP 时，Skill 会先给安装入口，并在当次对话交付可复制的手动生成材料。也可以直接说「只给我手动包，不联网」。
+
+也可下载 [《鹤舞朝阳》手动包](https://github.com/andyhuo520/ink-in-motion/releases/latest/download/crane-manual.zip)，按[仙鹤示例](examples/crane/)分四段制作。以下以金猪为例。
 
 1. 打开 [《金猪纳福》手动包](examples/pig/)，保存 K0 至 K4 五张底图，或使用对应提示词重新生成。
 2. 在 HappyWan 中选择 720p，按表依次提交五段，每段 9 秒。前四段传入相邻的首尾帧，最后一段只传 K4 作首帧。
